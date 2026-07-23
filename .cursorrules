@@ -1,0 +1,9 @@
+# Project Stack
+- Framework: React
+- Data Fetching: Axios
+- Graphics: SVG layouts
+
+# Conventions
+- Strictly front-end client implementation.
+- Use functional components and React hooks.
+- Commits must strictly follow the Conventional Commits format (feat, fix, chore, docs).
