@@ -1,0 +1,81 @@
+.service-record-form {
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #dde2e8;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 6%);
+}
+
+.service-record-form h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.service-record-form .form-field {
+  margin-bottom: 1rem;
+}
+
+.service-record-form label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.service-record-form input,
+.service-record-form select {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+  border: 1px solid #c5cdd6;
+  border-radius: 0.35rem;
+  background: #fff;
+}
+
+.service-record-form input:focus,
+.service-record-form select:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+  border-color: #2563eb;
+}
+
+.service-record-form input[aria-invalid='true'],
+.service-record-form select[aria-invalid='true'] {
+  border-color: #b91c1c;
+}
+
+.service-record-form .field-error {
+  margin: 0.35rem 0 0;
+  font-size: 0.8125rem;
+  color: #b91c1c;
+}
+
+.service-record-form button[type='submit'] {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 0.35rem;
+  cursor: pointer;
+}
+
+.service-record-form button[type='submit']:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.service-record-form button[type='submit']:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.service-record-form .submit-message {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  color: #15803d;
+  font-weight: 500;
+}
