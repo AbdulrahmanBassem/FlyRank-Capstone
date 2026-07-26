@@ -7,3 +7,6 @@
 - Strictly front-end client implementation.
 - Use functional components and React hooks.
 - Commits must strictly follow the Conventional Commits format (feat, fix, chore, docs).
+- Never use native HTML5 form validation. Forms must implement explicit client-side JavaScript validation logic that disables the submit button when invalid.
+- Forms must implement an asynchronous `isSubmitting` state to mock network requests and disable submission actions while processing.
+- All input fields must dynamically toggle an `aria-invalid` attribute tied to the React error state for that specific field.
